@@ -1,7 +1,7 @@
 # 2c.SIMULATING-ARP-RARP-PROTOCOLS
 
-# Name: Joshna.M
-# Reference Number: 212225230118
+# Name: Logamithra.k
+# Reference Number: 212225040201
  
 # AIM:
 To write a python program for simulating ARP protocols using TCP.
